@@ -1,39 +1,29 @@
 import { useState } from "react"
 import MemberPage from "./pages/MemberPage.jsx"
+import BoardPage from "./pages/BoardPage.jsx"
+import PaymentPage from "./pages/PaymentPage.jsx"
+import LessonPage from "./pages/LessonPage.jsx"
 
+import './Home.css'
+import AdminHeader from "./components/AdminHeader.jsx"
+import AdminNav from "./components/AdminNav.jsx"
 
 function Home() {
     const [activeTab, setActiveTab] = useState('member')
+    
     return (
     <>
-        <header>
-            <h1>Hello Korean Admin</h1>
-            <p>react-vite</p>
-        
+        <AdminHeader />
 
-            <div>
-                <span>admin 관리자님</span>
-                <span>사이트로 이동</span>
-                <span>관리자 로그아웃</span>
-            </div>
-        </header>
-
-        <nav>
-            <button onClick={() => setActiveTab('member')}>전체회원관리</button>
-            <button onClick={() => setActiveTab('board')}>문의글관리</button>
-            <button onClick={() => setActiveTab('payment')}>결제회원</button>
-            <button onClick={() => setActiveTab('lesson')}>수강생관리</button>
-        </nav>
+        <AdminNav activeTab={activeTab} setActiveTab={setActiveTab}/>
 
         <main>
             {/* 액티브값이 멤버일때 멤버페이지로 넘어가라는 뜻 */}
             {activeTab === 'member' && <MemberPage />}
+            {activeTab === 'board' && <BoardPage />}
+            {activeTab === 'payment' && <PaymentPage />}
+            {activeTab === 'lesson' && <LessonPage />}
         </main>
-
-
-
-
-
     </>
     
     )
