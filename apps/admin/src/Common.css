@@ -1,0 +1,92 @@
+/* 공통 상태 뱃지 (답변대기 답변완료) */
+
+.status {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status.done {
+    color: #1b7f3a;
+}
+
+.status.waiting {
+    color: #9a6a00;
+}
+
+
+/* 공통 버튼 (답변 삭제 버튼) */
+
+.btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.btn.answer {
+    background-color: #9ab0d1;
+    color: white;
+}
+
+.btn.delete {
+    background-color: #d35864;
+    color: white;
+}
+
+/* 공통 페이지 영역 */
+
+.admin-page {
+    padding: 24px;
+}
+
+.page-title-area {
+    margin-bottom: 20px;
+}
+
+.page-title-area h2 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.page-title-area p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* 공통 테이블 박스 */
+
+.table-box {
+    background-color: rgb(246, 246, 246);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+/* 공통 테이블 */
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+    border: 1px solid #9b9b9b;
+    padding: 12px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.admin-table th {
+    background-color: #eef7fa;
+    font-weight: bold;
+    color: #222;
+}
+
+.admin-table tbody tr:hover {
+    background-color: #f7fbff;
+}

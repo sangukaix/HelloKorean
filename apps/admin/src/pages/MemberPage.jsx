@@ -32,11 +32,14 @@ function MemberPage() {
     }
 
     return (
-        <section>
+    <section className="admin-page">
+        <div className="page-title-area">
             <h2>전체회원관리</h2>
-            <p>가입한 회원 목록을 관리합니다.</p>
+            <p>가입한 회원 목록을 확인하고 관리합니다.</p>
+            </div>
 
-            <table border="1">
+        <div className="table-box">
+            <table className="admin-table">
                 <thead>
                     <tr>
                         <th>번호</th>
@@ -67,6 +70,7 @@ function MemberPage() {
                     }
                 </tbody>
             </table>
+            </div>
         </section>
     )
 }

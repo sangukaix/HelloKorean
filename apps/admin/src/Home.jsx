@@ -4,6 +4,7 @@ import BoardPage from "./pages/BoardPage.jsx"
 import PaymentPage from "./pages/PaymentPage.jsx"
 import LessonPage from "./pages/LessonPage.jsx"
 
+import './Common.css'
 import './Home.css'
 import AdminHeader from "./components/AdminHeader.jsx"
 import AdminNav from "./components/AdminNav.jsx"
